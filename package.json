@@ -15,7 +15,7 @@
     "typecheck": "astro check"
   },
   "dependencies": {
-    "@astrojs/node": "^10.1.1",
+    "@astrojs/node": "^11.0.2",
     "@astrojs/react": "^5.0.0",
     "@emdash-cms/plugin-audit-log": "^0.2.0",
     "astro": "^6.3.0",
